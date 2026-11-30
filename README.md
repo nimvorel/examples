@@ -28,6 +28,10 @@ Both have a **monitor mode** (`"monitorMode": "new"`): run them on a schedule an
 | [`app-reviews/http/run-sync.sh`](app-reviews/http/run-sync.sh) | curl | Latest reviews of an app as JSON in one call |
 | [`mcp/README.md`](mcp/README.md) | MCP | Use both tools from Claude, Cursor or any MCP client |
 
+## Tutorials
+
+- [How to track hiring signals from Greenhouse, Lever and Ashby job boards (with code)](https://dev.to/nimvorel/how-to-track-hiring-signals-from-greenhouse-lever-and-ashby-job-boards-with-code-5hl3): the raw public endpoints, the hard parts (discovery, normalization, diffing) and daily alerts.
+
 ## Pricing (pay per result)
 
 - Jobs: from $1.00 to $2.00 per 1,000 jobs depending on your Apify plan, plus $0.50 per 1,000 companies checked.
