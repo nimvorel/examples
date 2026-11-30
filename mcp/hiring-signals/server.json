@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nimvorel/hiring-signals",
+  "title": "Hiring signals: Greenhouse, Lever & Ashby jobs",
+  "description": "Open jobs of any company from its ATS career site in one schema, with new-job alerts.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/nimvorel/examples",
+    "source": "github",
+    "subfolder": "mcp/hiring-signals"
+  },
+  "websiteUrl": "https://apify.com/nimvorel/career-site-jobs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=nimvorel/career-site-jobs",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_APIFY_TOKEN (Apify Console > Settings > API & Integrations). Clients with OAuth support can sign in instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

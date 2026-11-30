@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nimvorel/app-store-reviews",
+  "title": "App Store reviews & ratings monitor (iOS)",
+  "description": "iOS App Store reviews and ratings per country, with star/keyword filters and new-review alerts.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/nimvorel/examples",
+    "source": "github",
+    "subfolder": "mcp/app-store-reviews"
+  },
+  "websiteUrl": "https://apify.com/nimvorel/app-store-reviews",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=nimvorel/app-store-reviews",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_APIFY_TOKEN (Apify Console > Settings > API & Integrations). Clients with OAuth support can sign in instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
